@@ -1,0 +1,343 @@
+export const SUPPORTED_LANGUAGES = [
+  { code: 'es', label: 'ES', fullName: 'Español' },
+  { code: 'en', label: 'EN', fullName: 'English' },
+  { code: 'pt', label: 'PT', fullName: 'Português' },
+];
+
+export const UI_COPY = {
+  es: {
+    metaTitle: 'Javier Valdera Contador — Ingeniería en Computación, DevSecOps e IA',
+    skipToContent: 'Saltar al contenido principal',
+    nav: {
+      areas: 'Áreas',
+      experience: 'Experiencia',
+      certifications: 'Certificaciones',
+      projects: 'Proyectos',
+      skills: 'Habilidades',
+      contact: 'Contacto',
+    },
+    theme: {
+      toLight: 'Cambiar a modo claro',
+      toDark: 'Cambiar a modo oscuro',
+    },
+    hero: {
+      eyebrow: 'Santiago, Chile · Disponible para proyectos, consultoría y colaboración',
+      greeting: 'Hola, soy',
+      roleLine: 'Consultor de Soluciones TI · Ingeniería Civil en Ciencias de la Computación',
+      summary:
+        'Estudiante de Ingeniería Civil en Ciencias de la Computación (Universidad de Los Andes) con concentración en Ingeniería Civil Eléctrica y Minor en Innovación. Construyo software full-stack bajo metodologías DevSecOps, automatización de datos, inteligencia artificial y mentoría técnica.',
+      ctaExplore: 'Explorar por área de interés',
+      ctaCv: 'Descargar CV (PDF)',
+      ctaLinkedin: 'LinkedIn',
+      quickStats: [
+        { value: '4+', label: 'Pilares técnicos' },
+        { value: '4', label: 'Ascensos en Aclara' },
+        { value: '5', label: 'Certificaciones 2026' },
+        { value: '4', label: 'Idiomas' },
+      ],
+    },
+    lens: {
+      sectionTag: 'CV INTERACTIVO',
+      sectionTitle: 'Visualiza mi perfil según el área de interés',
+      sectionSubtitle:
+        'Selecciona un enfoque para destacar o filtrar al instante la experiencia, certificaciones, proyectos y stack tecnológico más relevantes de mi CV.',
+      modeLabel: 'Modo de vista:',
+      modeFilter: 'Filtrar',
+      modeHighlight: 'Destacar en contexto',
+      resetBtn: 'Ver perfil completo',
+      matchingLabel: 'Elementos alineados con esta área',
+      rolesCount: 'roles',
+      certsCount: 'certificaciones',
+      skillsCount: 'tecnologías',
+      projectsCount: 'proyectos',
+      activeAreaPrefix: 'Enfoque activo:',
+    },
+    experience: {
+      sectionTag: 'TRAYECTORIA',
+      sectionTitle: 'Experiencia Laboral y Académica',
+      sectionSubtitle:
+        'Evolución desde desarrollo de bases de datos y QA hasta liderazgo en consultoría TI DevSecOps y docencia universitaria.',
+      educationTitle: 'Formación Académica',
+      present: 'Presente',
+      progressionBadge: 'Progresión interna',
+      noMatch: 'No hay roles específicos en este filtro.',
+    },
+    certifications: {
+      sectionTag: 'CREDENCIALES VERIFICADAS',
+      sectionTitle: 'Certificaciones',
+      sectionSubtitle:
+        'Insignias verificables emitidas en 2026 en ciberseguridad, inteligencia artificial generativa y gestión de proyectos.',
+      verifyLink: 'Verificar en Credly',
+      noMatch: 'No hay certificaciones directas en esta área. Cambia a "Todos" o prueba Ciberseguridad, IA o Innovación.',
+    },
+    projects: {
+      sectionTag: 'PORTAFOLIO Y CASOS',
+      sectionTitle: 'Proyectos Destacados',
+      sectionSubtitle:
+        'Repositorios públicos y soluciones reales construidas entre hardware embebido, arquitectura web moderna y entornos empresariales.',
+      viewGithub: 'Ver en GitHub',
+      enterpriseBadge: 'Entorno corporativo privado',
+      publicBadge: 'Repositorio público',
+      noMatch: 'No hay proyectos etiquetados exclusivamente en esta área.',
+    },
+    skills: {
+      sectionTag: 'CAPACIDADES',
+      sectionTitle: 'Stack Tecnológico e Idiomas',
+      sectionSubtitle:
+        'Dominio técnico validado en producción, consultoría y ayudantías universitarias.',
+      techHeading: 'Manejo Computacional',
+      langHeading: 'Idiomas',
+      langSwitchHint: 'Este sitio está disponible en ES, EN y PT',
+      levels: {
+        advanced: 'Avanzado',
+        high: 'Alto',
+        intermediate: 'Intermedio',
+        basic: 'Básico',
+        native: 'Nativo',
+        production: 'En producción',
+      },
+    },
+    contact: {
+      sectionTag: 'CONTACTO',
+      sectionTitle: 'Conectemos para tu próximo proyecto',
+      sectionSubtitle:
+        'Abierto a desafíos en desarrollo de software, consultoría DevSecOps, ciberseguridad, inteligencia artificial e innovación tecnológica.',
+      emailLabel: 'Correo electrónico',
+      copyEmail: 'Copiar correo',
+      copiedEmail: '¡Copiado!',
+      linkedinLabel: 'Perfil profesional',
+      githubLabel: 'Código abierto',
+      cvLabel: 'Currículum actualizado',
+      cvAction: 'Abrir CV_JAVC.pdf',
+      locationNote: 'Santiago de Chile · Trabajo remoto e híbrido internacional',
+    },
+    footer: {
+      rights: 'Javier Antonio Valdera Contador.',
+      builtWith: 'Construido con React, Vite & Tailwind · Multilenguaje (ES / EN / PT)',
+    },
+  },
+
+  en: {
+    metaTitle: 'Javier Valdera Contador — Computer Science, DevSecOps & AI',
+    skipToContent: 'Skip to main content',
+    nav: {
+      areas: 'Focus Areas',
+      experience: 'Experience',
+      certifications: 'Certifications',
+      projects: 'Projects',
+      skills: 'Skills',
+      contact: 'Contact',
+    },
+    theme: {
+      toLight: 'Switch to light mode',
+      toDark: 'Switch to dark mode',
+    },
+    hero: {
+      eyebrow: 'Santiago, Chile · Open to consulting, engineering roles & collaborations',
+      greeting: "Hi, I'm",
+      roleLine: 'IT Solutions Consultant · Computer Science Engineering',
+      summary:
+        'Computer Science Engineering student at Universidad de Los Andes with a technological concentration in Electrical Engineering and a Minor in Innovation. I build full-stack software under DevSecOps practices, automated data pipelines, applied AI, and technical mentorship.',
+      ctaExplore: 'Explore by focus area',
+      ctaCv: 'Download CV (PDF)',
+      ctaLinkedin: 'LinkedIn',
+      quickStats: [
+        { value: '4+', label: 'Core domains' },
+        { value: '4', label: 'Roles at Aclara' },
+        { value: '5', label: '2026 Certifications' },
+        { value: '4', label: 'Languages' },
+      ],
+    },
+    lens: {
+      sectionTag: 'INTERACTIVE CV',
+      sectionTitle: 'Explore my profile by area of interest',
+      sectionSubtitle:
+        'Pick a focus lens to instantly highlight or filter the most relevant experience, certifications, projects, and tech stack from my CV.',
+      modeLabel: 'View mode:',
+      modeFilter: 'Filter',
+      modeHighlight: 'Highlight in context',
+      resetBtn: 'Show full profile',
+      matchingLabel: 'Items aligned with this focus area',
+      rolesCount: 'roles',
+      certsCount: 'certifications',
+      skillsCount: 'skills',
+      projectsCount: 'projects',
+      activeAreaPrefix: 'Active lens:',
+    },
+    experience: {
+      sectionTag: 'CAREER TRACK',
+      sectionTitle: 'Work & Academic Experience',
+      sectionSubtitle:
+        'Progression from database engineering and QA to IT DevSecOps consulting leadership and university AI instruction.',
+      educationTitle: 'Education',
+      present: 'Present',
+      progressionBadge: 'Internal progression',
+      noMatch: 'No roles match this specific filter.',
+    },
+    certifications: {
+      sectionTag: 'VERIFIED CREDENTIALS',
+      sectionTitle: 'Certifications',
+      sectionSubtitle:
+        'Verifiable 2026 digital badges across cybersecurity, generative AI, and project management.',
+      verifyLink: 'Verify on Credly',
+      noMatch: 'No direct certifications in this lens. Switch to "All" or explore Cybersecurity, AI, or Innovation.',
+    },
+    projects: {
+      sectionTag: 'PORTFOLIO & CASE STUDIES',
+      sectionTitle: 'Featured Projects',
+      sectionSubtitle:
+        'Public repositories and real-world engineering spanning embedded ML, modern web architecture, and enterprise IT.',
+      viewGithub: 'View on GitHub',
+      enterpriseBadge: 'Private enterprise delivery',
+      publicBadge: 'Public repository',
+      noMatch: 'No projects tagged exclusively in this area.',
+    },
+    skills: {
+      sectionTag: 'CAPABILITIES',
+      sectionTitle: 'Tech Stack & Languages',
+      sectionSubtitle:
+        'Hands-on technical stack validated across enterprise delivery, consulting, and university teaching.',
+      techHeading: 'Technical Stack',
+      langHeading: 'Languages',
+      langSwitchHint: 'This portfolio is available in ES, EN & PT',
+      levels: {
+        advanced: 'Advanced',
+        high: 'Proficient',
+        intermediate: 'Intermediate',
+        basic: 'Basic',
+        native: 'Native',
+        production: 'Production',
+      },
+    },
+    contact: {
+      sectionTag: 'GET IN TOUCH',
+      sectionTitle: "Let's build something impactful",
+      sectionSubtitle:
+        'Open to opportunities in full-stack development, DevSecOps consulting, cybersecurity, applied AI, and innovation.',
+      emailLabel: 'Email',
+      copyEmail: 'Copy email',
+      copiedEmail: 'Copied!',
+      linkedinLabel: 'Professional profile',
+      githubLabel: 'Open source',
+      cvLabel: 'Updated resume',
+      cvAction: 'Open CV_JAVC.pdf',
+      locationNote: 'Santiago, Chile · International remote & hybrid ready',
+    },
+    footer: {
+      rights: 'Javier Antonio Valdera Contador.',
+      builtWith: 'Built with React, Vite & Tailwind · Multilingual (ES / EN / PT)',
+    },
+  },
+
+  pt: {
+    metaTitle: 'Javier Valdera Contador — Ciência da Computação, DevSecOps e IA',
+    skipToContent: 'Ir para o conteúdo principal',
+    nav: {
+      areas: 'Áreas',
+      experience: 'Experiência',
+      certifications: 'Certificações',
+      projects: 'Projetos',
+      skills: 'Habilidades',
+      contact: 'Contato',
+    },
+    theme: {
+      toLight: 'Mudar para modo claro',
+      toDark: 'Mudar para modo escuro',
+    },
+    hero: {
+      eyebrow: 'Santiago, Chile · Disponível para projetos, consultoria e colaborações',
+      greeting: 'Olá, eu sou',
+      roleLine: 'Consultor de Soluções de TI · Engenharia em Ciência da Computação',
+      summary:
+        'Estudante de Engenharia Civil em Ciência da Computação (Universidad de Los Andes), com concentração tecnológica em Engenharia Elétrica e Minor em Inovação. Atuo em desenvolvimento full-stack com DevSecOps, automação de dados, inteligência artificial e mentoria técnica.',
+      ctaExplore: 'Explorar por área de interesse',
+      ctaCv: 'Baixar CV (PDF)',
+      ctaLinkedin: 'LinkedIn',
+      quickStats: [
+        { value: '4+', label: 'Pilares técnicos' },
+        { value: '4', label: 'Cargos na Aclara' },
+        { value: '5', label: 'Certificações 2026' },
+        { value: '4', label: 'Idiomas' },
+      ],
+    },
+    lens: {
+      sectionTag: 'CV INTERATIVO',
+      sectionTitle: 'Explore meu perfil por área de interesse',
+      sectionSubtitle:
+        'Selecione uma área para destacar ou filtrar instantaneamente experiências, certificações, projetos e tecnologias mais relevantes do meu currículo.',
+      modeLabel: 'Modo de exibição:',
+      modeFilter: 'Filtrar',
+      modeHighlight: 'Destacar no contexto',
+      resetBtn: 'Ver perfil completo',
+      matchingLabel: 'Itens alinhados com esta área',
+      rolesCount: 'cargos',
+      certsCount: 'certificações',
+      skillsCount: 'tecnologias',
+      projectsCount: 'projetos',
+      activeAreaPrefix: 'Foco ativo:',
+    },
+    experience: {
+      sectionTag: 'TRAJETÓRIA',
+      sectionTitle: 'Experiência Profissional e Acadêmica',
+      sectionSubtitle:
+        'Evolução desde bancos de dados e QA até liderança em consultoria de TI DevSecOps e ensino universitário de IA.',
+      educationTitle: 'Formação Acadêmica',
+      present: 'Atual',
+      progressionBadge: 'Progressão interna',
+      noMatch: 'Nenhum cargo corresponde a este filtro específico.',
+    },
+    certifications: {
+      sectionTag: 'CREDENCIAIS VERIFICADAS',
+      sectionTitle: 'Certificações',
+      sectionSubtitle:
+        'Badges verificáveis emitidos em 2026 em cibersegurança, inteligência artificial generativa e gestão de projetos.',
+      verifyLink: 'Verificar no Credly',
+      noMatch: 'Sem certificações diretas nesta área. Volte para "Tudo" ou explore Cibersegurança, IA ou Inovação.',
+    },
+    projects: {
+      sectionTag: 'PORTFÓLIO E CASES',
+      sectionTitle: 'Projetos em Destaque',
+      sectionSubtitle:
+        'Repositórios públicos e entregas reais entre hardware embarcado, arquitetura web moderna e sistemas corporativos.',
+      viewGithub: 'Ver no GitHub',
+      enterpriseBadge: 'Projeto corporativo privado',
+      publicBadge: 'Repositório público',
+      noMatch: 'Nenhum projeto marcado exclusivamente nesta área.',
+    },
+    skills: {
+      sectionTag: 'CAPACIDADES',
+      sectionTitle: 'Stack Tecnológico e Idiomas',
+      sectionSubtitle:
+        'Conhecimento técnico aplicado em produção, consultoria de TI e monitorias universitárias.',
+      techHeading: 'Stack Técnico',
+      langHeading: 'Idiomas',
+      langSwitchHint: 'Este site está disponível em ES, EN e PT',
+      levels: {
+        advanced: 'Avançado',
+        high: 'Alto',
+        intermediate: 'Intermediário',
+        basic: 'Básico',
+        native: 'Nativo',
+        production: 'Em produção',
+      },
+    },
+    contact: {
+      sectionTag: 'CONTATO',
+      sectionTitle: 'Vamos conversar sobre seu próximo projeto',
+      sectionSubtitle:
+        'Aberto a oportunidades em desenvolvimento full-stack, consultoria DevSecOps, cibersegurança, inteligência artificial e inovação.',
+      emailLabel: 'E-mail',
+      copyEmail: 'Copiar e-mail',
+      copiedEmail: 'Copiado!',
+      linkedinLabel: 'Perfil profissional',
+      githubLabel: 'Código aberto',
+      cvLabel: 'Currículo atualizado',
+      cvAction: 'Abrir CV_JAVC.pdf',
+      locationNote: 'Santiago, Chile · Pronto para atuação remota e híbrida internacional',
+    },
+    footer: {
+      rights: 'Javier Antonio Valdera Contador.',
+      builtWith: 'Construído com React, Vite & Tailwind · Multilíngue (ES / EN / PT)',
+    },
+  },
+};
